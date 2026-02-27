@@ -1,0 +1,46 @@
+<!-- no_header -->
+<!-- no_breadcrumbs -->
+<!-- no_cache -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{{ shop.shop_name }}</title>
+  <link rel="stylesheet" href="/assets/airplane_mode/css/portal.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h1 class="shop-title">{{ shop.shop_name }}</h1>
+
+      <div class="shop-info">
+        <p><strong>Airport:</strong> {{ shop.airport }}</p>
+        <p><strong>Monthly Rent:</strong> ${{ shop.monthly_rent }}</p>
+        <p><strong>Status:</strong> 
+          <span class="status {{ shop.status | lower }}">
+            {{ shop.status }}
+          </span>
+        </p>
+      </div>
+
+      <div class="actions">
+        <a class="btn-primary" href="/shop-lead?shop={{ shop.name }}">
+          Interested? Submit Shop Lead
+        </a>
+
+        <a class="btn-secondary" href="/shops">
+          ← Back to Shops
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

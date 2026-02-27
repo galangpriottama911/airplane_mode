@@ -1,0 +1,10 @@
+<div class="card mb-3 mt-3">
+	<div class="card-body">
+		<h5 class="card-title">{{ frappe.db.get_value("Airplane", doc.airplane, "airline") }}</h5>
+		<p class="card-text">{{ doc.source_airport_code }} → {{ doc.destination_airport_code }}</p>
+		<p>{{ doc.date_of_departure }} | {{ doc.time_of_departure }}</p>
+		<a class="btn btn-primary" href="{{ doc.route }}">View Flight</a>
+	</div>
+</div>
+<!-- this is a sample default list template -->
+ 

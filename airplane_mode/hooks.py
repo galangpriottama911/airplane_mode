@@ -3,7 +3,20 @@ app_title = "Airplane-Mode"
 app_publisher = "gatama"
 app_description = "airplane-mode"
 app_email = "galang@intelion.co.id"
-app_license = "mit"
+app_license = "mit" 
+
+fixtures = [
+    {
+        "doctype": "Shop Type"
+    }
+]
+
+scheduler_events = {
+    "monthly": [
+        "airplane_mode.airport_shops.utils.send_rent_reminders"
+    ]
+}
+
 
 # Apps
 # ------------------

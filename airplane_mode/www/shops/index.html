@@ -1,0 +1,46 @@
+<!-- no_header -->
+<!-- no_breadcrumbs -->
+<!-- no_cache -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Airport Shops</title>
+    <link rel="stylesheet" href="/assets/airplane_mode/css/portal.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="page-title">Airport Shops</h1>
+
+        {% if shops and shops|length > 0 %}
+
+            <div class="shop-grid">
+                {% for shop in shops %}
+                    <div class="shop-card">
+                        <h2>{{ shop.shop_name }}</h2>
+                        <p class="airport">{{ shop.airport }}</p>
+                        <p class="rent">$ {{ shop.monthly_rent }}</p>
+
+                        <a class="btn-primary" href="/shops/{{ shop.name }}">
+                            View Details
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+
+        {% else %}
+
+            <div class="empty-state">
+                <p>No shops available at the moment.</p>
+            </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+</html>
